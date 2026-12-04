@@ -1,6 +1,6 @@
 # EmporiUm Sales Territory Analysis
 Sales and Marketing Analysis using Python
-Capstone 2:
+
 
 Sales & Marketing Analysis
 Project Overview:             
