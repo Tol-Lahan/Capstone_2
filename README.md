@@ -50,4 +50,4 @@ customer_list.csv
 Conclusion
 The analysis identified revenue opportunities, top-performing stores, valuable customers, and product categories to guide future marketing decisions.
 
-https://www.loom.com/share/8de8adb2bcd24f20a08bb37908de4ba7
+[Watch my capstone presentation](https://www.loom.com/share/8de8adb2bcd24f20a08bb37908de4ba7)
