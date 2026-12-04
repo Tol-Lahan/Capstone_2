@@ -6,6 +6,7 @@ Sales & Marketing Analysis
 Project Overview:             
 
 Analyzed in-store sales data for Connecticut and Massachusetts to evaluate revenue, store performance, customer activity, and product category trends.
+
 Tools Used
 Python
 Pandas
