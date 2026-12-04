@@ -1,4 +1,5 @@
-Capstone 2: Sales & Marketing Analysis
+Capstone 2:
+Sales & Marketing Analysis
 Project Overview
 Analyzed in-store sales data for Connecticut and Massachusetts to evaluate revenue, store performance, customer activity, and product category trends.
 Tools Used
@@ -6,6 +7,7 @@ Python
 Pandas
 Matplotlib
 Google Colab
+
 Key Findings
 1. Territory Information
 Connecticut: Ellen Lemon — 8 stores
