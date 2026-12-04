@@ -1,7 +1,8 @@
 Capstone 2:
 
 Sales & Marketing Analysis
-Project Overview
+Project Overview:             
+
 Analyzed in-store sales data for Connecticut and Massachusetts to evaluate revenue, store performance, customer activity, and product category trends.
 Tools Used
 Python
@@ -13,21 +14,26 @@ Key Findings
 1. Territory Information
 Connecticut: Ellen Lemon — 8 stores
 Massachusetts: Bo Heap — 18 stores
-2. Total Revenue (2022–2025)
+
+3. Total Revenue (2022–2025)
 Connecticut: $2,392,222.44
 Massachusetts: $5,733,256.27
 Both territories had their highest revenue month in October 2025.
-3. Top-Performing Stores
+
+5. Top-Performing Stores
 Connecticut: New London — $331,116.76
 Massachusetts: Worcester — $602,183.44
-4. Top Customers
+
+7. Top Customers
 Connecticut: Marie S. — $4,388.87
 Massachusetts: Beverly Crusher — $4,758.92
-5. Product Category Analysis
+
+9. Product Category Analysis
 Technology & Accessories generated substantial revenue.
 Textbooks were another significant revenue contributor.
 Stationery and Supplies had high sales volume.
-6. Marketing Recommendations
+
+11. Marketing Recommendations
 Prioritize Massachusetts for marketing investment.
 Promote Technology & Accessories and Textbooks.
 Use loyalty incentives to retain high-value customers.
